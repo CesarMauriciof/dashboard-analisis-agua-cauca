@@ -327,10 +327,10 @@ El paso a paso detallado está en [`docs/despliegue.md`](docs/despliegue.md).
 
 | Integrante | Rol principal | Aportes |
 |:---|:---|:---|
-| **Carlos Mario Lasso Bolaños** | Datos y limpieza — tarea más fácil | Descarga, limpieza, auditoría y diccionario |
+| **Carlos Mario Lasso Bolaños** | Datos y limpieza | Descarga, limpieza, auditoría y diccionario |
 | **Keiner Alex Buitron Pareja** | Análisis descriptivo | Evolución, ranking y brecha urbano-rural |
 | **Yeison Andrés Anaya Camacho** | Dashboard y comunicación | Streamlit, capturas, informe y video |
-| **Cesar Mauricio Florez Ruiz** | Contexto y modelo — tarea más difícil | Comparación nacional, modelo predictivo y pronóstico 2026 |
+| **Cesar Mauricio Florez Ruiz** | Contexto y modelo — | Comparación nacional, modelo predictivo y pronóstico 2026 |
 
 Completar nombres y aportes en [`docs/equipo.md`](docs/equipo.md).
 
