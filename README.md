@@ -6,13 +6,13 @@
 
 **Observatorio reproducible de la calidad del agua para consumo humano en los 42 municipios del Cauca, construido con datos abiertos, Python y Streamlit.**
 
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.12-377C2A?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.66-FF4B4B?logo=streamlit&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-7.2-3F4F75?logo=plotly&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.9-F7931E?logo=scikitlearn&logoColor=white)
 ![License](https://img.shields.io/badge/Licencia-MIT-green)
 ![Status](https://img.shields.io/badge/Estado-Completo-brightgreen)
-![Data](https://img.shields.io/badge/Datos-Abiertos%20·%20SIVICAP-1565C0)
+![Data](https://img.shields.io/badge/Datos-Abiertos%20%C2%B7%20SIVICAP-1565C0)
 
 <br>
 
@@ -200,7 +200,7 @@ Los detalles de descarga, columnas y decisiones de limpieza están en [`data/REA
 │   ├── config.py                  # Rutas, umbrales, catálogo y colores
 │   ├── cleaning.py                # Limpieza y auditoría reproducible
 │   ├── analysis.py                # Tablas y figuras descriptivas
-│   └── model.py                   # Panel, modelos y pronóstico 2026
+│   └── model.py                   # Modelo y pronóstico 2026
 ├── notebooks/                     # 01_limpieza · 02_analisis · 03_modelo (ejecutados)
 ├── figures/                       # 8 figuras PNG
 ├── reports/
@@ -327,10 +327,10 @@ El paso a paso detallado está en [`docs/despliegue.md`](docs/despliegue.md).
 
 | Integrante | Rol principal | Aportes |
 |:---|:---|:---|
-| **[Nombre A]** | Datos y limpieza | Descarga, limpieza, auditoría, diccionario |
-| **[Nombre B]** | Análisis descriptivo | Evolución, ranking, brecha urbano-rural |
-| **[Nombre C]** | Contexto y modelo | Comparación nacional, modelo, pronóstico |
-| **[Nombre D]** | Dashboard y comunicación | Streamlit, capturas, informe, video |
+| **Carlos Mario Lasso Bolaños** | Datos y limpieza — tarea más fácil | Descarga, limpieza, auditoría y diccionario |
+| **Keiner Alex Buitron Pareja** | Análisis descriptivo | Evolución, ranking y brecha urbano-rural |
+| **Yeison Andrés Anaya Camacho** | Dashboard y comunicación | Streamlit, capturas, informe y video |
+| **Cesar Mauricio Florez Ruiz** | Contexto y modelo — tarea más difícil | Comparación nacional, modelo predictivo y pronóstico 2026 |
 
 Completar nombres y aportes en [`docs/equipo.md`](docs/equipo.md).
 
